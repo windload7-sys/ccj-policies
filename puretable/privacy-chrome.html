@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PureTable (Chrome Extension)</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 40px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; line-height: 1.25; }
+    .meta { margin: 0 0 24px; color: #475569; font-size: 0.95rem; }
+    h2 {
+      margin: 26px 0 10px;
+      padding-top: 14px;
+      border-top: 1px solid #f1f5f9;
+      font-size: 1.15rem;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    code {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #f1f5f9;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — PureTable (Chrome Extension)</h1>
+    <p class="meta"><strong>Effective Date:</strong> 2026-12-07</p>
+
+    <h2>1. Summary</h2>
+    <p>
+      PureTable processes webpage table content <strong>strictly on your device</strong> and only when you
+      explicitly click the extension icon on the active tab. We do not collect, store on remote servers,
+      sell, or share any personal data or browsing history.
+    </p>
+
+    <h2>2. Data Handled</h2>
+    <ul>
+      <li>
+        <strong>Website Content (Processed Locally Only):</strong> When you click the PureTable icon, the
+        extension inspects the active tab's DOM (<code>&lt;table&gt;</code> and ARIA grid elements) inside
+        your browser solely to display detected tables and convert the table you select into Excel
+        (<code>.xlsx</code>), CSV, TSV, or Markdown files. This content never leaves your device.
+      </li>
+      <li>
+        <strong>Hidden Form Fields:</strong> Hidden, password, and file input fields inside tables are
+        skipped and never included in exports or previews.
+      </li>
+      <li>
+        <strong>Table Previews (Temporary, In Memory):</strong> When you choose Preview, the selected table
+        is held in <code>chrome.storage.session</code>, which is kept in memory only. It is never written
+        to disk, is replaced by your next preview, and is cleared when you close the browser.
+      </li>
+      <li>
+        <strong>Extension Preferences:</strong> Your export preferences (such as Smart Numbers, UTF-8 BOM,
+        and merged-cell handling) are saved locally in <code>chrome.storage.local</code>.
+      </li>
+    </ul>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li>
+        <code>activeTab</code> &amp; <code>scripting</code>: Temporarily accesses only the currently active
+        tab at the moment you click PureTable, so tables on that page can be detected and highlighted.
+      </li>
+      <li>
+        <code>storage</code>: Saves your export preferences locally (<code>chrome.storage.local</code>) and
+        holds the table you preview in memory-only session storage (<code>chrome.storage.session</code>).
+      </li>
+    </ul>
+
+    <h2>4. Network Requests &amp; Third-Party SDKs</h2>
+    <p>
+      PureTable (Free v0.1.0) makes <strong>zero external network requests</strong>. It contains no
+      analytics, no telemetry, no advertising SDKs, and no remote code.
+    </p>
+
+    <h2>5. Chrome Web Store Privacy Dashboard Disclosures</h2>
+    <ul>
+      <li>
+        <strong>Data Usage:</strong> Website content (handled locally on-device for user-requested table
+        extraction; not collected or transmitted off-device).
+      </li>
+      <li><strong>Remote Code:</strong> No, does not use remote code.</li>
+    </ul>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this privacy policy, please contact:
+      <a href="mailto:ccjsudoku@gmail.com">ccjsudoku@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
